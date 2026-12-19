@@ -1,0 +1,288 @@
+{
+  "app" : "ClearTube",
+  "items" : [
+    {
+      "added" : "2026-12-18T19:19:11Z",
+      "children" : [
+        {
+          "added" : "2026-12-18T22:18:52Z",
+          "channel" : "고고씽 GOGOSING",
+          "channelID" : "UCcc8hGY5L6S874k6o_J1v7w",
+          "duration" : 242,
+          "frameVideoID" : "YSuT7TPogwU",
+          "id" : "03DEA36A-5DDF-450A-9D5C-EEA1FA80E02C",
+          "kind" : "video",
+          "title" : "[MV] 허회경 - Nowhere | 백번의 추억 OST",
+          "ytID" : "YSuT7TPogwU"
+        },
+        {
+          "added" : "2026-12-18T19:16:48Z",
+          "channel" : "Arin K-dramaOST",
+          "channelID" : "UCm1ieKNTlU2gt6l8xAhNK7w",
+          "duration" : 272,
+          "frameVideoID" : "Q4AQxxTYsGg",
+          "id" : "1A1613BC-3CBE-424B-B607-6BC0C218EC16",
+          "kind" : "video",
+          "title" : "강아솔 (Kang Asol) - 다정하게 아름답길 (Someday, Tears Become Stars) A Hundred Memories) OST Part.2 Lyrics | 가사",
+          "ytID" : "Q4AQxxTYsGg"
+        },
+        {
+          "added" : "2026-12-18T22:28:12Z",
+          "channel" : "Yebit 예빛",
+          "channelID" : "UCmE0RiW8jsvY3DnXVJI1EUg",
+          "duration" : 263,
+          "frameVideoID" : "CHnqZtc1W7k",
+          "id" : "2FEA99C6-B142-4D72-87BC-4B98500B5D5E",
+          "kind" : "video",
+          "title" : "YOUR STARRY EYES",
+          "ytID" : "CHnqZtc1W7k"
+        },
+        {
+          "added" : "2026-12-18T23:06:47Z",
+          "channel" : "김택균",
+          "channelID" : "UC9mbBDcnWYM_Re76auIC-9g",
+          "frameVideoID" : "YSuT7TPogwU",
+          "id" : "96AF6127-AEBF-423E-8018-A428C7F9DE23",
+          "kind" : "playlist",
+          "title" : "잔잔한곡",
+          "ytID" : "PLZqD2Gj1iHYK3zV2rOrZgc6UCfPGC2YD4"
+        },
+        {
+          "added" : "2026-12-19T02:49:57Z",
+          "channel" : "Reina&Mika",
+          "channelID" : "UCUHQKAw1KHvgfohu2KRImQg",
+          "duration" : 196,
+          "frameVideoID" : "wbdgHPLpAHM",
+          "id" : "A942A30C-8C61-4F3E-9FDE-4177649E1571",
+          "kind" : "video",
+          "title" : "'Square' [백예린] 펑키시티팝 커버 (숏버전)",
+          "ytID" : "wbdgHPLpAHM"
+        }
+      ],
+      "id" : "134D17B8-E983-4BB6-A6A2-AA23CE742419",
+      "kind" : "folder",
+      "title" : "음악"
+    },
+    {
+      "added" : "2026-12-18T22:19:07Z",
+      "children" : [
+        {
+          "added" : "2026-12-18T19:17:31Z",
+          "avatar" : "https:\/\/yt3.ggpht.com\/cRJI2_V8ASErjPRjNdCsuX7Y-gYk5Zib0Zg1-wCOcCqKCAIJQVOJ37oT0SwmUBXy4u_jpSwfCw=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "듀리",
+          "channelID" : "UC2U8C7lmbQpfBeAW8fTP_jg",
+          "id" : "2880EAA2-F5F2-4290-B6F9-7B55689E22BA",
+          "kind" : "channel",
+          "title" : "듀리",
+          "ytID" : "UC2U8C7lmbQpfBeAW8fTP_jg"
+        },
+        {
+          "added" : "2026-12-19T01:35:01Z",
+          "avatar" : "https:\/\/yt3.ggpht.com\/qVIOVfyx0iNLCdz2ys_TNt9ocU5Zrfbw7XsceaDmc9NJmkFnAliVmAQEq8-n-gGSbqqX_NFoUg=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "Reina&Mika",
+          "channelID" : "UCUHQKAw1KHvgfohu2KRImQg",
+          "id" : "03BED5BA-3407-4ED1-948C-2E24DA7D4DA3",
+          "kind" : "channel",
+          "title" : "Reina&Mika",
+          "ytID" : "UCUHQKAw1KHvgfohu2KRImQg"
+        },
+        {
+          "added" : "2026-12-19T14:18:10Z",
+          "avatar" : "https:\/\/yt3.googleusercontent.com\/ytc\/AIdro_mEIt0UOp5uO-ta6M5wqeDnbfVjJDGdpxyklceRT4I3nw=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "천주교대전교구",
+          "channelID" : "UCTazjw79hXYUoblS2roIt8Q",
+          "id" : "0139284E-7C86-4DF7-97FE-32535E64D85F",
+          "kind" : "channel",
+          "title" : "천주교대전교구",
+          "ytID" : "UCTazjw79hXYUoblS2roIt8Q"
+        },
+        {
+          "added" : "2026-12-19T14:19:16Z",
+          "avatar" : "https:\/\/yt3.ggpht.com\/EtXspGV2iHDwfsy2H1CeCFjQ9QegnT2YMTRk_L_VJoogKawsixOJUl3oq7KaYVYCnn6S_4hyYQ=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "기록문화연구소",
+          "channelID" : "UCjbLLe1sLRIqzh5YPqnOFiA",
+          "id" : "3ADE08DB-F3A3-4A9B-9DDE-711A1985802A",
+          "kind" : "channel",
+          "title" : "기록문화연구소",
+          "ytID" : "UCjbLLe1sLRIqzh5YPqnOFiA"
+        },
+        {
+          "added" : "2026-12-19T14:22:35Z",
+          "avatar" : "https:\/\/yt3.ggpht.com\/ytc\/AIdro_m18_OrhRNm8w21sEEKKOvr4xmFA7TIAVd6kNb9M2LtnXT-FQc=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "한의학 강의",
+          "channelID" : "UCSDDf0oBOhLlU0nc66RAcnQ",
+          "id" : "D131480D-3424-46F4-95C7-4FBF0C2ACD7D",
+          "kind" : "channel",
+          "title" : "한의학 강의",
+          "ytID" : "UCSDDf0oBOhLlU0nc66RAcnQ"
+        },
+        {
+          "added" : "2026-12-19T14:16:16Z",
+          "avatar" : "https:\/\/yt3.googleusercontent.com\/ytc\/AIdro_mxeSR_sWrtZ48XUDepRqCB2LB6bLiN8YP6hSn_45RPxA=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "유난스런윤한의사",
+          "channelID" : "UC3YMHwtNos3a_G0o-YlMyPQ",
+          "id" : "EACB32A0-FDAB-4F64-BD13-040BC6AD072E",
+          "kind" : "channel",
+          "title" : "유난스런윤한의사",
+          "ytID" : "UC3YMHwtNos3a_G0o-YlMyPQ"
+        },
+        {
+          "added" : "2026-12-19T14:26:26Z",
+          "avatar" : "https:\/\/yt3.ggpht.com\/hp7cmUbnpQZY3q7jEgbTOAuKYu0oJpmcIDazjROnqrFUrrXYBwb_ZAVtq-AtEGMOm8qgBMrc=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "옛날티비 : KBS Archive",
+          "channelID" : "UCpdvFXMZkqFLdp1nagLkOhg",
+          "id" : "3A347373-D741-4250-903D-B3F33ED3CD14",
+          "kind" : "channel",
+          "title" : "옛날티비 : KBS Archive",
+          "ytID" : "UCpdvFXMZkqFLdp1nagLkOhg"
+        },
+        {
+          "added" : "2026-12-19T14:04:41Z",
+          "avatar" : "https:\/\/yt3.ggpht.com\/Ucd87xYBxZRckWxFpDN1UB3dGSDfSq5TC9EVKyPE3XbrXs5EJaAYL2cN-xIKMLICgLMfpBuh=s176-c-k-c0x00ffffff-no-rj-mo",
+          "channel" : "매일미사독서와복음.오늘미사",
+          "channelID" : "UCJTU_W_Ws7TMx1icF2y6bfA",
+          "id" : "4B4265E1-FB36-49EB-A76A-E6CE97905DA7",
+          "kind" : "channel",
+          "title" : "매일미사독서와복음.오늘미사",
+          "ytID" : "UCJTU_W_Ws7TMx1icF2y6bfA"
+        }
+      ],
+      "id" : "889BAB9C-504C-4D37-B0BF-043187F3AE67",
+      "kind" : "folder",
+      "title" : "채널"
+    },
+    {
+      "added" : "2026-12-19T14:20:01Z",
+      "channel" : "기록문화연구소",
+      "channelID" : "UCjbLLe1sLRIqzh5YPqnOFiA",
+      "duration" : 866,
+      "frameVideoID" : "2fyClb1mm5Y",
+      "id" : "33C97DF3-B571-4292-8177-741CEC322FA4",
+      "kind" : "video",
+      "title" : "[본회퍼의 설교] 잠잠히 하나님만 기다린다는 것의 참된 의미",
+      "ytID" : "2fyClb1mm5Y"
+    },
+    {
+      "added" : "2026-12-19T14:23:21Z",
+      "channel" : "무비키",
+      "channelID" : "UCkG4Jz48_Euxg6_Q8Edb0Zw",
+      "duration" : 1407,
+      "frameVideoID" : "wgIVoi3FegU",
+      "id" : "C1626293-0C6C-43F3-8F8C-BC82B06AE37E",
+      "kind" : "video",
+      "title" : "29금 전문 거장 감독이 만든 반전 스릴러이자 기묘하고 미스터리한 분위기가 대박인 보기 드문 걸작 스릴러입니다",
+      "ytID" : "wgIVoi3FegU"
+    },
+    {
+      "added" : "2026-12-19T14:23:59Z",
+      "channel" : "무비키",
+      "channelID" : "UCkG4Jz48_Euxg6_Q8Edb0Zw",
+      "duration" : 1357,
+      "frameVideoID" : "pbw1QCRNvj8",
+      "id" : "29336E49-65E4-4C0E-AB9E-BC11C4EDE6AE",
+      "kind" : "video",
+      "title" : "와..스릴러로 로튼토마토 지수 91%를 기록하기가 쉽지 않은데, 아니나 다를까 진짜 거친 강렬함 그 자체였습니다",
+      "ytID" : "pbw1QCRNvj8"
+    },
+    {
+      "added" : "2026-12-19T14:24:37Z",
+      "channel" : "떨보(떨면서 보다)",
+      "channelID" : "UCSWfQx_FmacNLgVcDVSK1rQ",
+      "duration" : 1555,
+      "frameVideoID" : "hqC1Oxqt4Nw",
+      "id" : "74F186C1-4453-47B2-A588-11097CCDE0C9",
+      "kind" : "video",
+      "title" : "(매운맛) 자기 자신을 '박제'해버린 남자, 그 뒤에 숨겨진 충격적인 시대적 은유 | 《택시더미아》 완벽해설 결말포함",
+      "ytID" : "hqC1Oxqt4Nw"
+    },
+    {
+      "added" : "2026-12-19T14:25:37Z",
+      "channel" : "메트로부산",
+      "channelID" : "UCHe3wePQKLiCUj-i9y0ka-g",
+      "duration" : 53,
+      "frameVideoID" : "lWIwMSeRn7A",
+      "id" : "84AB7C7C-2321-4BDF-8495-90D591004F65",
+      "kind" : "video",
+      "title" : "1979년 서울 지하철 풍경",
+      "ytID" : "lWIwMSeRn7A"
+    },
+    {
+      "added" : "2026-12-19T14:27:24Z",
+      "channel" : "그장면속으로",
+      "channelID" : "UCJzvotOqDZN9nd2QlBXu8FA",
+      "duration" : 475,
+      "frameVideoID" : "7YuFH-va_Sk",
+      "id" : "A8D4130F-FA32-408B-AD14-A3A737EDCE99",
+      "kind" : "video",
+      "title" : "1977년 크리스마스 서울 실제 영상 | 49년 전 명동·쌀막걸리·버스 안내양·홍수환",
+      "ytID" : "7YuFH-va_Sk"
+    },
+    {
+      "added" : "2026-12-19T14:27:33Z",
+      "channel" : "KTV  다큐",
+      "channelID" : "UCdldaYzWKlB-Ozdu043MWWg",
+      "duration" : 102,
+      "frameVideoID" : "bjJwwQ9qNKM",
+      "id" : "E505E522-9FE2-4151-8C11-AFD13766A92F",
+      "kind" : "video",
+      "title" : "(70년대 명동) 77년 크리스마스 명동 분위기",
+      "ytID" : "bjJwwQ9qNKM"
+    },
+    {
+      "added" : "2026-12-19T14:27:45Z",
+      "channel" : "시대수첩",
+      "channelID" : "UC5qqmZmfcp1K2J4TPQ2sBmw",
+      "duration" : 201,
+      "frameVideoID" : "Pcv7QP0yzE4",
+      "id" : "8DDAE540-24FB-4998-8AFF-49D03AAFE177",
+      "kind" : "video",
+      "title" : "부모님이 보낸 크리스마스 | 1970년대 서울의 풍경",
+      "ytID" : "Pcv7QP0yzE4"
+    },
+    {
+      "added" : "2026-12-19T14:28:29Z",
+      "channel" : "스브스뉴스 SUBUSUNEWS",
+      "channelID" : "UCQabORQKQRHP-iUqe-xIFvg",
+      "duration" : 102,
+      "frameVideoID" : "akbnXdf9yms",
+      "id" : "1FE02B4A-9C78-4AA3-ACC0-B1410F179C69",
+      "kind" : "video",
+      "title" : "※90년대 영상※ 옛날 성탄절 이모저모",
+      "ytID" : "akbnXdf9yms"
+    },
+    {
+      "added" : "2026-12-19T14:28:32Z",
+      "channel" : "옛날티비 : KBS Archive",
+      "channelID" : "UCpdvFXMZkqFLdp1nagLkOhg",
+      "duration" : 1012,
+      "frameVideoID" : "edDoDDpgUWY",
+      "id" : "8F16F8E8-4F27-49A5-9B1E-1EF6933BDB2C",
+      "kind" : "video",
+      "title" : "🎄🎅80년대 성탄절은 어땠을까? Merry Christmas! 🎄🎅 [그땐그랬지: 80년대 크리스마스]",
+      "ytID" : "edDoDDpgUWY"
+    },
+    {
+      "added" : "2026-12-19T14:28:41Z",
+      "channel" : "그장면속으로",
+      "channelID" : "UCJzvotOqDZN9nd2QlBXu8FA",
+      "duration" : 245,
+      "frameVideoID" : "dAwZLfTPyiA",
+      "id" : "96ADA99E-A23A-41E4-9F9B-406C28288CFA",
+      "kind" : "video",
+      "title" : "1995년 크리스마스 이브, 서울 거리 풍경 | 명동·종로·강남역·롯데월드 그때 그 겨울로",
+      "ytID" : "dAwZLfTPyiA"
+    },
+    {
+      "added" : "2026-12-19T14:28:54Z",
+      "channel" : "개웃겨",
+      "channelID" : "UCWjaRjPVGJ0T-q-kB8_j_eQ",
+      "duration" : 476,
+      "frameVideoID" : "fthaumDNKHY",
+      "id" : "60E00391-53BA-4E18-9900-B96F0EC4ED59",
+      "kind" : "video",
+      "title" : "1981-82년 성탄절 서울 실제 영상 마지막 🎅크리스마스 🎄 AI아님 第5共和國",
+      "ytID" : "fthaumDNKHY"
+    }
+  ],
+  "version" : 1
+}
