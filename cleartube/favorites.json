@@ -80,14 +80,26 @@
           "ytID" : "qRP9n-hNF_E"
         },
         {
-          "added" : "2026-12-21T04:09:05Z",
+          "added" : "2026-12-21T04:03:39Z",
           "channel" : "Reina&Mika",
           "channelID" : "UCUHQKAw1KHvgfohu2KRImQg",
           "duration" : 240,
-          "id" : "26375453-D0BB-42E1-9CC9-973BB76CA279",
+          "frameVideoID" : "R8gWMGVc6aw",
+          "id" : "A4D5D56B-185A-45AA-A265-CF76994E640B",
           "kind" : "video",
           "title" : "'1999년 크리스마스에는...' [핑클] 소프트 시티팝 커버",
           "ytID" : "R8gWMGVc6aw"
+        },
+        {
+          "added" : "2026-12-21T04:09:24Z",
+          "channel" : "Campus GAYO 대학가요제",
+          "channelID" : "UCJJ1Iyf4kWDTBSmrddck6Kg",
+          "duration" : 244,
+          "frameVideoID" : "aUlFy3xHUzo",
+          "id" : "741DA298-C92B-4690-A2A0-615F5E71921E",
+          "kind" : "video",
+          "title" : "[MV] 펜타클 (PENTACLE) - 으라차차",
+          "ytID" : "aUlFy3xHUzo"
         }
       ],
       "id" : "134D17B8-E983-4BB6-A6A2-AA23CE742419",
