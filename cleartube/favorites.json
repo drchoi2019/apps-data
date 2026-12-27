@@ -216,6 +216,15 @@
       "title" : "채널"
     },
     {
+      "added" : "2026-12-27T15:18:18Z",
+      "children" : [
+
+      ],
+      "id" : "1D062F39-ECEC-41E0-9C70-9AB66AE24887",
+      "kind" : "folder",
+      "title" : "즐겨찾기"
+    },
+    {
       "added" : "2026-12-19T14:20:01Z",
       "channel" : "기록문화연구소",
       "channelID" : "UCjbLLe1sLRIqzh5YPqnOFiA",
